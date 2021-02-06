@@ -5,4 +5,5 @@ Welcome to the flightcomputer2020 wiki!
 
 ## Design Articles
 [Power Regulation Guide (WIP)](https://github.com/uorocketry/flightcomputer2020/wiki/Power-Regulation-Guide)
+
 [Creating a Circuit using CAD Software](https://github.com/uorocketry/flightcomputer2020/wiki/Creating-a-Circuit-using-CAD-Software)
