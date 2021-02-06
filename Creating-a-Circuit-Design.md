@@ -5,7 +5,7 @@ uORocketry uses Altium Designer for all of our circuit needs (free for students 
 ## Option 1:  Get Altium up and running (if you have Windows)
 1. Go to the Alitim website and enrol for a student license. [Link](https://www.altium.com/solutions/academic-programs/student-licenses)
 2. When you get your confirmation email, activate, download and install Altium. 
-3. When you’re ready to play with it, try following this tutorial (thanks Adrian for finding this)! [Link] (This will show you how you create a project, including a schematic and a board. https://www.altium.com/documentation/altium-designer/from-idea-to-manufacture-driving-a-pcb-design-through-altium-designer?version=18.1)
+3. When you’re ready to play with it, try following this tutorial (thanks Adrian for finding this)! [Link](This will show you how you create a project, including a schematic and a board. https://www.altium.com/documentation/altium-designer/from-idea-to-manufacture-driving-a-pcb-design-through-altium-designer?version=18.1)
 Optional: Message me (Magdalena) and I’ll add you to our shared Altium workspace with your email.  (I don’t think I can do this until you’ve signed up.)
 
 
