@@ -1,5 +1,4 @@
-# Creating a Circuit Design
-
+# Creating a Circuit using CAD Software
 uORocketry uses Altium Designer for all of our circuit needs (free for students with student emails).  Unfortunately it currently only works on Windows, so if you are using Mac or Linux, we recommend using EAGLE instead on a non-collaborative project.
 
 ## Option 1:  Get Altium up and running (if you have Windows)
